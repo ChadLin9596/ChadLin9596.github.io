@@ -144,6 +144,45 @@ html {
     text-align: center;
 }
 
+/* LinkedIn-style #OPENTOWORK frame: a green band over the lower-left edge of the photo */
+.menu .image .open-to-work {
+    position: relative;
+    display: inline-block;
+    line-height: 0;
+}
+
+.menu .image .open-to-work::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    background: conic-gradient(transparent 90deg, #448c3c 130deg, #448c3c 290deg, transparent 330deg);
+    -webkit-mask: radial-gradient(farthest-side, transparent 73.5%, #000 74.5%);
+    mask: radial-gradient(farthest-side, transparent 73.5%, #000 74.5%);
+    pointer-events: none;
+}
+
+.menu .image .open-to-work-label {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+    pointer-events: none;
+}
+
+.menu .image .open-to-work-label text {
+    fill: #fff;
+    font-family: 'Lato', sans-serif;
+    font-size: 7px;
+    font-weight: 900;
+    letter-spacing: 0.4px;
+}
+
 .menu .author-content {
     margin: 40px 0px 60px 0px;
 }
@@ -322,6 +361,11 @@ html {
 }
 
 /* Buttons */
+
+.white-button {
+    display: inline-block;
+    margin: 0 5px;
+}
 
 .white-button a {
     display: inline-block;
