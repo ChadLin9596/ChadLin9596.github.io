@@ -57,6 +57,7 @@
                     <!-- <li><a href="#section1">Welcome</a></li> -->
                     <li><a href="#section2">Experience</a></li>
                     <li><a href="#section3">Project</a></li>
+                    <li><a href="#section5">CV</a></li>
                     <li><a href="#section4">Contact Me</a></li>
                 </ul>
             </nav>
@@ -267,6 +268,10 @@
                                             </h4>
                                             <p>keywords: Flow Matching, HD Map maintenance, Change Detection</p>
                                             <div class="white-button">
+                                                <a href="https://chadlin9596.github.io/SceneUpdate-Detect-Then-Refine"
+                                                target="_blank">Project Website / GitHub</a>
+                                            </div>
+                                            <div class="white-button">
                                                 <a href="https://youtu.be/_sPOA7S9RrY"
                                                 target="_blank">YouTube</a>
                                             </div>
@@ -364,6 +369,69 @@
         </div>
     </section>
 
+    <section class="section cv" data-section="section5">
+        <div class="container">
+
+            <div class="section-heading">
+                <h2>CV</h2>
+                <div class="line-dec"></div>
+                <span>
+                    View or download my CV in the format that suits you.
+                </span>
+            </div>
+
+            <div class="left-image-post">
+                <div class="row">
+                    <div class="col-md-3">
+                        <h4>Download</h4>
+                    </div>
+                    <div class="col-md-9">
+
+                        <div class="experience-item">
+                            <div style="display: flex; justify-content: space-between;">
+                                <h5>Curriculum Vitae (Australian format)</h5>
+                                <h6><em>2 pages</em></h6>
+                            </div>
+                            <span>
+                                Full CV with profile, research details, open source,
+                                teaching, patents and awards.
+                            </span>
+                            <br>
+                            <div class="white-button">
+                                <a href="cv/au_cv.pdf" target="_blank" rel="noopener">View</a>
+                            </div>
+                            <div class="white-button">
+                                <a href="cv/au_cv.pdf" download="Chad_Lin_CV_AU.pdf">Download</a>
+                            </div>
+                        </div>
+
+                        <div class="rule-footer"></div>
+
+                        <div class="experience-item">
+                            <div style="display: flex; justify-content: space-between;">
+                                <h5>Résumé (US format)</h5>
+                                <h6><em>1 page</em></h6>
+                            </div>
+                            <span>
+                                One-page summary of education, research, industry
+                                experience, publications and skills.
+                            </span>
+                            <br>
+                            <div class="white-button">
+                                <a href="cv/us_cv.pdf" target="_blank" rel="noopener">View</a>
+                            </div>
+                            <div class="white-button">
+                                <a href="cv/us_cv.pdf" download="Chad_Lin_Resume_US.pdf">Download</a>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
     <section class="section contact-me" data-section="section4">
         <div class="container">
             <div class="section-heading">
@@ -443,6 +511,12 @@
     </script>
 
     <style>
+        /* Isotope's itemSelector (.isotope-item) matches none of the projects (.isotope-item2),
+           so it sets the box height to 0 and the projects spill into the next section. */
+        .my-work .isotope-box {
+            height: auto !important;
+        }
+
         .work-experience-list {
             list-style-type: circle; /* Ensures bullet points are used */
             padding-left: 0px; /* Adds some padding to the left for better readability */
